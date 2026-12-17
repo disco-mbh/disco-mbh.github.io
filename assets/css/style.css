@@ -2,9 +2,18 @@
    DISCO — colours taken from the accretion-disc illustration.
    Change the values below to restyle the whole site.
    ===================================================================== */
-@font-face { font-family: "Fraunces"; src: url(../fonts/fraunces-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: "Fraunces"; src: url(../fonts/fraunces-latin-wght-italic.woff2) format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
-@font-face { font-family: "Inter"; src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-greek-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-greek-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-ext-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-ext-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 
 :root {
   --void:     #f3e4d2;   /* sand panels */
@@ -21,15 +30,14 @@
   --jet:      #2f6ea3;   /* cold accent: the jet — links */
   --radius:   14px;
   --maxw:     1140px;
-  --serif:    "Fraunces", Georgia, serif;
-  --sans:     "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font:     "Source Serif 4", Georgia, serif;   /* the only font of the site */
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 106.25%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
-  font: 16px/1.6 var(--sans);
+  font: 1rem/1.6 var(--font);
   background-image: radial-gradient(1200px 600px at 85% -10%, rgba(232,163,92,.18), transparent 60%),
                     radial-gradient(900px 500px at -10% 110%, rgba(143,184,224,.14), transparent 60%);
   background-attachment: fixed; min-height: 100vh; display: flex; flex-direction: column;
@@ -37,7 +45,7 @@ body {
 #main { flex: 1; }
 a { color: var(--jet); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--rust); }
-h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.01em; }
+h1, h2, h3 { font-family: var(--font); font-weight: 600; line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.01em; }
 h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
 h2 { font-size: 1.55rem; }
 h3 { font-size: 1.15rem; }
@@ -58,7 +66,7 @@ section.wrap { margin-top: 56px; }
   border-bottom: 1px solid var(--line);
 }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none;
-  font: 700 1.35rem/1 var(--serif); letter-spacing: .12em; }
+  font: 700 1.35rem/1 var(--font); letter-spacing: .12em; }
 .brand img { display: block; }
 #nav { margin-left: auto; }
 #nav ul { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; flex-wrap: wrap; }
@@ -75,7 +83,7 @@ section.wrap { margin-top: 56px; }
 }
 
 /* ---------- buttons, pills, chips ---------- */
-.btn, .btn-ghost { display: inline-block; padding: 11px 20px; border-radius: 999px; font: 600 .95rem var(--sans);
+.btn, .btn-ghost { display: inline-block; padding: 11px 20px; border-radius: 999px; font: 600 .95rem var(--font);
   text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: .15s; }
 .btn { background: linear-gradient(135deg, #e8a35c, var(--ember)); color: #2b0d06; }
 .btn:hover { color: #2b0d06; filter: brightness(1.1); transform: translateY(-1px); }
@@ -119,7 +127,7 @@ body[data-page="home"] .site-footer { margin-top: 0; }
   display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; align-items: center; }
 .hero h1 { font-size: clamp(3.5rem, 10vw, 6.5rem); letter-spacing: .14em; margin-bottom: .1em;
   background: linear-gradient(100deg, #fbf2e6 30%, #e8a35c 70%, #c86924); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.acronym { font-family: var(--serif); font-style: italic; font-size: 1.2rem; color: #e0c6ab; max-width: 520px; }
+.acronym { font-family: var(--font); font-style: italic; font-size: 1.2rem; color: #e0c6ab; max-width: 520px; }
 .acronym b { color: #e8a35c; font-style: normal; font-weight: 700; font-size: 1.15em; }
 .tagline { font-size: 1.15rem; max-width: 540px; }
 .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
@@ -158,13 +166,13 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 .team-chip small { display: block; color: var(--muted); font-size: .8rem; }
 
 .avatar { border-radius: 50%; object-fit: cover; flex: none; }
-.avatar.initials { display: inline-grid; place-items: center; font-family: var(--serif); font-weight: 700; color: #1a0402;
+.avatar.initials { display: inline-grid; place-items: center; font-family: var(--font); font-weight: 700; color: #1a0402;
   background: radial-gradient(circle at 30% 30%, var(--sand), var(--ember) 70%, #7d3212); }
 
 /* ---------- research ---------- */
 .research-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
 .research h2 { margin-top: 12px; font-size: 1.35rem; }
-.research .short { color: var(--gold); font-style: italic; font-family: var(--serif); }
+.research .short { color: var(--gold); font-style: italic; font-family: var(--font); }
 .research.local { border-top: 3px solid var(--gold); }
 .research.distant { border-top: 3px solid var(--jet); }
 .research.both { border-image: linear-gradient(90deg, var(--gold), var(--jet)) 1; border-top-width: 3px; border-style: solid; border-left: 0; border-right: 0; border-bottom: 0; }
@@ -188,7 +196,7 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 .year { color: var(--gold); font-size: 1.3rem; margin: 32px 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
 .pubs { list-style: none; padding: 0; margin: 0; }
 .pub { padding: 14px 0; border-bottom: 1px dashed var(--line); }
-.pub-title { font-family: var(--serif); font-size: 1.08rem; color: var(--text); text-decoration: none; font-weight: 600; }
+.pub-title { font-family: var(--font); font-size: 1.08rem; color: var(--text); text-decoration: none; font-weight: 600; }
 .pub-title:hover { color: var(--jet); text-decoration: underline; }
 .authors { font-size: .9rem; color: var(--muted); margin: 4px 0 2px; }
 .authors .me { color: var(--gold); font-weight: 600; }
@@ -226,7 +234,7 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 .notes { font-size: .88rem; color: var(--muted); }
 .datechip { flex: none; width: 52px; text-align: center; border-radius: 10px; background: var(--void); padding: 6px 0; line-height: 1.1; }
 .datechip span { display: block; font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--gold); }
-.datechip b { font: 700 1.35rem var(--serif); }
+.datechip b { font: 700 1.35rem var(--font); }
 .page-head .btn { margin-top: 6px; }
 .cal-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: start; }
 @media (max-width: 960px) { .cal-layout { grid-template-columns: 1fr; } }
