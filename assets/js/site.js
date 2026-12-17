@@ -194,7 +194,7 @@ render.home = async (cfg, main) => {
         <p class="tagline">${esc(cfg.tagline)}</p>
         <div class="cta">
           <a class="btn" href="research.html">Our research</a>
-          <a class="btn-ghost" href="theses.html">Thesis proposals</a>
+          <a class="btn-ghost" href="people.html">Our group</a>
         </div>
       </div>
       <img class="hero-logo" src="assets/img/logo.svg" alt="DISCO logo: a disco ball wrapped in an accretion disc">
