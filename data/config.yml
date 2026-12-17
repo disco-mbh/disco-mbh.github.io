@@ -8,7 +8,7 @@ full_name: "Distant & local Investigations of Supermassive black holes, Coronae 
 tagline: "From the nearest nuclear transients to the most distant quasars: we study how black holes eat, shine and shape their surroundings."
 
 # Contact email shown in the footer and on the Theses page
-email: "disco.group@example.com"   # <-- REPLACE
+email: ""   # <-- REPLACE
 
 # Optional links (leave "" to hide)
 github: "https://github.com/disco-mbh"
