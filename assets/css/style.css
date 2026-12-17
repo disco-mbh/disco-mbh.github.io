@@ -22,16 +22,18 @@
   --surface2: #fdecd2;   /* hover / inputs */
   --line:     rgba(92, 52, 38, .20);
   --text:     #2e211c;   /* main text: willow bark */
-  --muted:    #6b4a35;   /* secondary text */
+  --muted:    #5d4a42;   /* secondary text */
   --sun:      #ecad32;   /* the sun */
   --sky:      #e89423;   /* orange sky */
   --ember:    #d07325;   /* dry grass, bright */
-  --gold:     #a63a22;   /* accent for text on light background: red grass */
-  --rust:     #6d3026;   /* deep accent: red-brown field — header */
-  --red:      #8c2b1c;   /* deepest red of the grass — page titles */
+  --gold:     #b23a1c;   /* accent for text on light background: red grass */
+  --rust:     #6d3026;   /* deep accent: red-brown field — link hover */
+  --red:      #b8321a;   /* vivid red of the grass — page titles */
   --sand:     #d1a53d;
   --olive:    #5c5f1f;   /* green grass */
   --jet:      #28627c;   /* cold accent: the river (darkened to be readable) — links */
+  --banner:   linear-gradient(90deg, #f2b53a, #e89423 55%, #e07a24);   /* sunset sky: top bar */
+  --river:    #28627c;   /* footer */
   --radius:   14px;
   --maxw:     1140px;
   --font:     "Source Serif 4", Georgia, serif;   /* the only font of the site */
@@ -66,22 +68,21 @@ section.wrap { margin-top: 56px; }
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 24px;
-  padding: 10px 24px; background: var(--rust);
-  border-bottom: 4px solid var(--sky);
+  padding: 10px 24px; background: var(--banner);
 }
-.brand { display: flex; align-items: center; gap: 10px; color: #fff3dc; text-decoration: none;
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none;
   font: 700 1.35rem/1 var(--font); letter-spacing: .12em; }
 .brand img { display: block; }
 #nav { margin-left: auto; }
 #nav ul { list-style: none; display: flex; gap: 4px; margin: 0; padding: 0; flex-wrap: wrap; }
-#nav a { display: block; padding: 8px 12px; border-radius: 999px; color: #fbe6c4; text-decoration: none; font-size: .95rem; }
-#nav a:hover { color: #fff; background: rgba(255,255,255,.14); }
-#nav a[aria-current="page"] { color: var(--text); background: var(--sun); font-weight: 600; }
+#nav a { display: block; padding: 8px 12px; border-radius: 999px; color: var(--text); text-decoration: none; font-size: .95rem; }
+#nav a:hover { color: var(--text); background: rgba(255,255,255,.35); }
+#nav a[aria-current="page"] { color: var(--gold); background: #fff; font-weight: 600; }
 .nav-toggle { display: none; margin-left: auto; background: var(--surface); color: var(--text);
   border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: inherit; cursor: pointer; }
 @media (max-width: 920px) {
   .nav-toggle { display: block; }
-  #nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--rust); border-bottom: 4px solid var(--sky); }
+  #nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--banner); box-shadow: 0 12px 24px -12px rgba(92,52,38,.5); }
   #nav.open { display: block; }
   #nav ul { flex-direction: column; padding: 8px 16px 16px; }
 }
@@ -260,9 +261,9 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 .gcal { width: 100%; height: 600px; border: 0; border-radius: var(--radius); background: #fff; }
 
 /* ---------- footer ---------- */
-.site-footer { margin-top: 80px; padding: 28px 24px; background: var(--text);
-  display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; color: #ecd9b0; font-size: .88rem; }
-.site-footer a { color: var(--sun); }
+.site-footer { margin-top: 80px; padding: 28px 24px; background: var(--river);
+  display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; color: #e6f0f3; font-size: .88rem; }
+.site-footer a { color: #ffd071; }
 .site-footer a:hover { color: #fff; }
 .foot-links { display: flex; gap: 18px; }
 .credit { width: 100%; font-size: .78rem; opacity: .7; }
@@ -271,3 +272,4 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 [hidden] { display: none !important; }
 .speakers { color: var(--muted); }
 .conf h3 { margin-top: 1.2em; }
+.conf .btn { margin-top: 18px; }
