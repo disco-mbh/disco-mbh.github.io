@@ -1,0 +1,40 @@
+# ============================================================
+#  RESEARCH TOPICS
+#  scale: local | distant | both   (sets the label on the card)
+#  text: you can use Markdown (**bold**, *italic*, [link](https://...))
+# ============================================================
+
+- title: "Tidal disruption events"
+  scale: local
+  short: "Stars torn apart by dormant black holes."
+  text: "When a star wanders too close to a quiescent supermassive black hole it is shredded, and part of its debris is accreted. We study the high-energy emission and long-term variability of these flares, search for overlooked events in X-ray archives, and model the debris streams with hydrodynamical simulations."
+
+- title: "AGN in dwarf galaxies"
+  scale: local
+  short: "The lightest black holes that still shine."
+  text: "Dwarf galaxies host the least massive nuclear black holes we know, and they are the closest analogues of the seeds of the first quasars. Using eROSITA and Chandra we look for X-ray bright AGN in local dwarfs and study how they affect their hosts."
+
+- title: "Disc–corona physics"
+  scale: both
+  short: "How the hot corona and the accretion disc talk to each other."
+  text: "The tight, non-linear relation between the X-ray and UV luminosity of AGN tells us that the accretion disc and the X-ray corona are coupled. We study its dispersion, its dependence on black hole mass and accretion rate, and what it reveals about the physics of the innermost regions."
+
+- title: "Quasars as cosmological probes"
+  scale: distant
+  short: "Turning quasars into standard candles."
+  text: "Because the X-ray–UV relation does not evolve with redshift, quasars can be used to measure distances well beyond the reach of supernovae. We build and validate clean quasar samples and use them to extend the Hubble diagram to redshift ~7."
+
+- title: "High-z AGN and Little Red Dots"
+  scale: distant
+  short: "Black holes in the young Universe."
+  text: "JWST has revealed a population of compact, red, broad-line sources in the early Universe. Combining JWST with deep X-ray data, we test which accretion scenarios are compatible with their puzzling properties, alongside the most luminous quasars at z > 3."
+
+- title: "Obscuration and outflows"
+  scale: both
+  short: "The gas that hides black holes and the winds they launch."
+  text: "From ultra-fast outflows to Compton-thick nuclei, we study how gas close to the black hole absorbs its emission and how winds carry energy into the host galaxy, using XMM-Newton, Chandra and XRISM."
+
+- title: "Compact accretors"
+  scale: local
+  short: "Ultraluminous X-ray sources and accreting white dwarfs."
+  text: "Accretion is the same physics on every scale. We study ultraluminous X-ray sources, supersoft sources and accreting white dwarfs to test accretion near and above the Eddington limit."

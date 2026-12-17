@@ -1,0 +1,41 @@
+# ============================================================
+#  PEOPLE
+#  To add a person, copy one block (from "- name:" to the last line)
+#  and paste it at the bottom, keeping the same indentation.
+#  photo: put a square image in assets/img/people/ and write its file name.
+#         Leave "" to show the initials instead.
+#  role: founder | member | student | alumni
+# ============================================================
+
+- name: "Andrea Sacchi"
+  role: founder
+  position: "Researcher"
+  affiliation: "INAF – IASF Milano, Italy"
+  photo: ""
+  interests: "Tidal disruption events, AGN in dwarf galaxies, the X-ray/UV relation of quasars, Little Red Dots, accreting white dwarfs and ULXs, X-ray archive mining."
+  links:
+    email: "andresach94@gmail.com"
+    orcid: "https://orcid.org/0000-0002-7295-5661"
+    website: ""
+
+- name: "Matilde Signorini"
+  role: founder
+  position: "Research Fellow"
+  affiliation: "ESA – ESTEC, Noordwijk, The Netherlands"
+  photo: ""
+  interests: "Disc–corona interaction, cosmology with quasars (LX–LUV relation, variability, BLR size), obscuration and outflows, high-redshift AGN."
+  links:
+    email: ""
+    orcid: ""
+    website: "https://matildesignorini.com/"
+
+- name: "Bartolomeo Trefoloni"
+  role: founder
+  position: "Postdoctoral researcher"      # <-- CHECK
+  affiliation: "Affiliation to be added"   # <-- REPLACE
+  photo: ""
+  interests: "Panchromatic properties of quasars across cosmic time, quasars as standard candles, JWST-discovered AGN and Little Red Dots."
+  links:
+    email: ""
+    orcid: ""
+    website: ""

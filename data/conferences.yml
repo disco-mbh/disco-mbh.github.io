@@ -1,0 +1,42 @@
+# ============================================================
+#  CONFERENCES & WORKSHOPS ORGANISED BY THE GROUP
+#  start / end: dates in the format YYYY-MM-DD
+#  status: free text shown as a label (e.g. planning, registration open, programme online)
+#  deadlines: optional list of { label, date }  (past ones are struck through)
+#  speakers: optional list of invited speakers
+#  Past events move automatically to the "Past events" section.
+#  To add a new event, copy the whole block below and paste it at the bottom.
+# ============================================================
+
+- name: "The Super Conference: Super-Eddington Accretion onto Supermassive Black Holes"
+  start: 2027-03-08
+  end: 2027-03-12
+  location: "Sexten Center for Astrophysics — Sport & Kurhotel Bad Moos, Sexten (BZ), Italy"
+  status: "applications closed"
+  website: "https://www.sexten-cfa.eu/event/scon27/"
+  image: ""
+  description: |
+    Is super-Eddington accretion a rare and short-lived episode, or a common phase in the growth of
+    supermassive black holes? This workshop brings together observers and theorists working on accretion
+    at all cosmic epochs, from steady AGN to transients, with an eye on the earliest black holes,
+    the Little Red Dots and the impact of feedback on black hole–galaxy co-evolution.
+  sessions:
+    - "Measuring the Eddington ratio"
+    - "When does super-Eddington accretion happen?"
+    - "Where: which sources sustain super-critical flows"
+    - "How: crossing the Eddington limit, diagnostics and feedback"
+  speakers:
+    - "Elena Dalla Bontà"
+    - "Matthew Temple"
+    - "Tommaso Zana"
+    - "Claudio Ricci"
+    - "Alessia Tortosa"
+    - "Hannah Übler"
+    - "Stefano Carniani"
+    - "Erini Lambrides"
+    - "Andrew Mummery"
+  deadlines:
+    - label: "Applications"
+      date: 2026-10-30
+    - label: "Talk notifications"
+      date: 2026-11-30

@@ -1,0 +1,39 @@
+# ============================================================
+#  THESIS PROPOSALS
+#  level: Bachelor | Master | PhD   (you can write more than one: "Bachelor / Master")
+#  status: open | assigned | closed
+#  description: Markdown allowed. Use "|" and indent to write several lines.
+#  The three entries below are EXAMPLES: edit or delete them.
+# ============================================================
+
+- title: "Hunting tidal disruption events in X-ray archives"
+  level: "Master"
+  status: open
+  supervisors: "A. Sacchi"
+  where: "INAF – IASF Milano"
+  skills: "Python, basic X-ray astronomy (we will teach you the rest)"
+  description: |
+    Thousands of X-ray sources in the Chandra and XMM-Newton catalogues have never been looked at closely.
+    The student will cross-match these catalogues with optical surveys to find nuclear flares
+    consistent with tidal disruption events, and characterise their spectra and light curves.
+
+- title: "How tight is the X-ray/UV relation of quasars?"
+  level: "Bachelor / Master"
+  status: open
+  supervisors: "M. Signorini, B. Trefoloni"
+  where: "Remote / co-supervised"
+  skills: "Python, statistics"
+  description: |
+    The relation between X-ray and UV luminosity of quasars is the key to use them as standard candles.
+    The project will test how the observed scatter depends on the sample selection and on the
+    quality of the data, using public SDSS and eROSITA catalogues.
+
+- title: "Little Red Dots in the X-rays"
+  level: "Master / PhD"
+  status: open
+  supervisors: "A. Sacchi, B. Trefoloni"
+  where: "INAF – IASF Milano"
+  skills: "Python; interest in high-redshift galaxies"
+  description: |
+    JWST found many compact red sources at high redshift that show broad lines but are surprisingly
+    faint in the X-rays. The student will stack deep Chandra data to constrain their accretion properties.

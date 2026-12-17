@@ -1,0 +1,97 @@
+# ============================================================
+#  GROUP PUBLICATIONS
+#  Add new papers at the TOP. Group members' names are highlighted
+#  automatically (see data/people.yml).
+#  link: paper URL (ADS, DOI, arXiv). If left "", the site creates
+#        a NASA/ADS search link from the title.
+#  topic: should match one of the titles in data/research.yml (optional)
+#  type: refereed | proceedings
+# ============================================================
+
+- title: "The X-ray-to-UV relation does not evolve in homogeneous quasar samples"
+  authors: "G. Risaliti, E. Lusso, E. Nardini, C. Niccolai, M. Ralowski, A. Sacchi, A. Shlentsova, M. Signorini, B. Trefoloni"
+  journal: "A&A"
+  year: 2026
+  type: refereed
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "The X-ray–UV luminosity relation of eROSITA quasars"
+  authors: "A. Sacchi, G. Risaliti, M. Signorini, E. Nardini, E. Lusso, B. Trefoloni"
+  journal: "A&A, 703, A273"
+  year: 2025
+  type: refereed
+  topic: "Disc–corona physics"
+  link: ""
+
+- title: "Quasars as standard candles VI: spectroscopic validation of the cosmological sample"
+  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, A. Marconi, G. Bargiacchi, A. Sacchi, P. Pietrini, M. Signorini"
+  journal: "A&A, 689, A109"
+  year: 2024
+  type: refereed
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "Quasars as standard candles V. Accounting for the dispersion in the LX–LUV relation down to ≲ 0.06 dex"
+  authors: "M. Signorini, G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, A. Sacchi, B. Trefoloni"
+  journal: "A&A, 687, A32"
+  year: 2024
+  type: refereed
+  topic: "Disc–corona physics"
+  link: ""
+
+- title: "The most luminous blue quasars at 3.0 < z < 3.3. III. LBT spectra and accretion parameters"
+  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, G. Bargiacchi, S. Bisogni, F. Civano, M. Elvis, G. Fabbiano, R. Gilli, A. Marconi, G. T. Richards, A. Sacchi, F. Salvestrini, M. Signorini, C. Vignali"
+  journal: "A&A, 677, A111"
+  year: 2023
+  type: refereed
+  topic: "High-z AGN and Little Red Dots"
+  link: ""
+
+- title: "Quasars as standard candles IV. Analysis of the X-ray and UV indicators of the disc-corona relation"
+  authors: "M. Signorini, G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, A. Sacchi, B. Trefoloni"
+  journal: "A&A, 676, A143"
+  year: 2023
+  type: refereed
+  topic: "Disc–corona physics"
+  link: ""
+
+- title: "Building the high-redshift Hubble Diagram with quasars"
+  authors: "M. Signorini, G. Risaliti, A. Sacchi, E. Lusso, E. Nardini"
+  journal: "MmSAI, 94, 259"
+  year: 2023
+  type: proceedings
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "Quasars as high-redshift standard candles"
+  authors: "G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, A. Sacchi, M. Signorini, B. Trefoloni"
+  journal: "Astron. Nachr., e20230054"
+  year: 2023
+  type: proceedings
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "Quasars as high-redshift standard candles"
+  authors: "A. Sacchi, G. Risaliti, M. Signorini, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, F. Civano, M. Elvis, G. Fabbiano, R. Gilli, B. Trefoloni, C. Vignali"
+  journal: "A&A, 663, L7"
+  year: 2022
+  type: refereed
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "Quasars at High-Redshift: Physics and Cosmology"
+  authors: "G. Risaliti, A. Caccianiga, R. Gilli, M. Paolillo, L. Amati, G. Bargiacchi, S. Belladitta, D. Dallacasa, A. Diana, T. Di Girolamo, F. Haardt, L. Ighina, E. Lusso, S. Marchesi, A. Moretti, R. Nanni, E. Nardini, A. Peca, E. Piedipalumbo, A. Sacchi, T. Sbarrato, P. Severgnini, M. Signorini, C. Spingola, B. Trefoloni"
+  journal: "MmSAI, 93, 64"
+  year: 2022
+  type: proceedings
+  topic: "Quasars as cosmological probes"
+  link: ""
+
+- title: "The most luminous blue quasars at 3.0 < z < 3.3. II. C IV/X-ray emission and accretion disc physics"
+  authors: "E. Lusso, E. Nardini, S. Bisogni, G. Risaliti, R. Gilli, G. T. Richards, F. Salvestrini, C. Vignali, G. Bargiacchi, F. Civano, M. Elvis, G. Fabbiano, A. Marconi, A. Sacchi, M. Signorini"
+  journal: "A&A, 653, A158"
+  year: 2021
+  type: refereed
+  topic: "Disc–corona physics"
+  link: ""

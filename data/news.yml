@@ -1,0 +1,13 @@
+# ============================================================
+#  NEWS (the most recent 4 are shown on the home page)
+#  Add new items at the TOP. text: Markdown allowed.
+# ============================================================
+
+- date: 2026-12-17
+  text: "**DISCO is online!** Welcome to the new home of our group."
+
+- date: 2026-12-01
+  text: "Andrea presented our latest results at *Highly Accreting Supermassive Black Holes Across all Cosmic Times* in Santiago, Chile."
+
+- date: 2025-10-01
+  text: "Our paper on the [X-ray–UV relation of eROSITA quasars](https://ui.adsabs.harvard.edu/search/q=title%3A%22X-ray%E2%80%93UV%20luminosity%20relation%20of%20eROSITA%20quasars%22) is out in A&A."

@@ -1,0 +1,19 @@
+# ============================================================
+#  GROUP MEETINGS (shown in the calendar on the Meetings page)
+#  date: YYYY-MM-DD (first occurrence)   time / end: HH:MM (Italian time)
+#  where: room or video-call link (leave "" to hide)
+#  repeat: weekly | biweekly | monthly   (optional)  +  until: YYYY-MM-DD
+#  skip: list of dates to skip for repeating meetings (holidays, conferences...)
+#  Everyone can download each meeting (or all of them) as a calendar file.
+#  To add a one-off meeting, copy a block and remove the repeat/until/skip lines.
+# ============================================================
+
+- title: "DISCO weekly meeting"
+  date: 2026-12-18
+  time: "14:30"
+  end: "15:30"
+  where: ""            # e.g. "Zoom" or a link
+  repeat: weekly
+  until: 2027-12-31
+  skip: [2026-12-25, 2027-01-01]
+  notes: "Every Friday, 14:30–15:30."
