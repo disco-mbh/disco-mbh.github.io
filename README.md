@@ -80,4 +80,4 @@ Nei testi lunghi si può usare Markdown: `**grassetto**`, `*corsivo*`, `[link](h
 Nella cartella del sito: `python3 -m http.server` e poi aprite <http://localhost:8000>. (Aprire `index.html` con doppio clic non funziona: il browser blocca la lettura dei file in `data/`.)
 
 ---
-Immagine della home: illustrazione NASA/JPL-Caltech. Font: Fraunces e Inter (SIL Open Font License). Librerie incluse: js-yaml, marked (MIT).
+Immagine della home: illustrazione NASA/JPL-Caltech. Font: Source Serif 4 (SIL Open Font License). Librerie incluse: js-yaml, marked (MIT).
