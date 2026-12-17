@@ -5,12 +5,20 @@
 #  link: paper URL (ADS, DOI, arXiv). If left "", the site creates
 #        a NASA/ADS search link from the title.
 #  topic: should match one of the titles in data/research.yml (optional)
-#  type: refereed | proceedings
+#  type: refereed | proceedings | submitted
 # ============================================================
+
+- title: "Fooled by mass? Recovering the Γ–λEdd relation of quasars from their X-ray variability"
+  authors: "M. Signorini, ..., A. Sacchi, ..., B. Trefoloni, ..."   # <-- complete the author list (and check the order)
+  journal: "arXiv:2609.37607"
+  year: 2026
+  type: submitted
+  topic: "Accretion discs and Eddington ratios"
+  link: "https://arxiv.org/abs/2609.37607"
 
 - title: "The X-ray-to-UV relation does not evolve in homogeneous quasar samples"
   authors: "G. Risaliti, E. Lusso, E. Nardini, C. Niccolai, M. Ralowski, A. Sacchi, A. Shlentsova, M. Signorini, B. Trefoloni"
-  journal: "A&A"
+  journal: "A&A, 715, A461"
   year: 2026
   type: refereed
   topic: "Quasars as cosmological probes"
