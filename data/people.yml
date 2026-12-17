@@ -11,7 +11,7 @@
   role: founder
   position: "Researcher"
   affiliation: "INAF – IASF Milano, Italy"
-  photo: ""
+  photo: "assets/img/AS_pic.png"
   interests: "Tidal disruption events, AGN in dwarf galaxies, the X-ray/UV relation of quasars, Little Red Dots, accreting white dwarfs and ULXs, X-ray archive mining."
   links:
     email: "andrea.sacchi@inaf.it"
