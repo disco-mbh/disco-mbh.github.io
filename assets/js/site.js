@@ -91,7 +91,9 @@ function renderChrome(cfg, page) {
     btn.setAttribute("aria-expanded", String(!open));
     $("#nav").classList.toggle("open", !open);
   });
-  $("#footer").innerHTML = `
+  // The bottom banner appears only when there is something to link to (see data/config.yml)
+  const hasLinks = cfg.email || cfg.github || cfg.ads_library;
+  $("#footer").innerHTML = !hasLinks ? "" : `
   <footer class="site-footer">
     <div><strong>${esc(cfg.name)}</strong> — ${esc(cfg.full_name)}</div>
     <div class="foot-links">

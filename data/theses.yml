@@ -37,3 +37,25 @@
   description: |
     JWST found many compact red sources at high redshift that show broad lines but are surprisingly
     faint in the X-rays. The student will stack deep Chandra data to constrain their accretion properties.
+
+- title: "Catching a corona in the act: the flare of NGC 3783"
+  level: "Master"
+  status: open
+  supervisors: "M. Signorini"
+  where: "Remote / Leiden"
+  skills: "Basic Python; background in astrophysics, ideally some knowledge of AGN"
+  description: |
+    In July 2024 the active galaxy NGC 3783 produced a large X-ray flare while XRISM, XMM-Newton and
+    NuSTAR were all observing it. The student will follow how the X-ray spectrum changed before, during
+    and after the flare, to test different scenarios for the black hole's corona.
+
+- title: "The hidden growth of black holes: obscured AGN across cosmic time"
+  level: "Master"
+  status: open
+  supervisors: "M. Signorini"
+  where: "Remote / Leiden"
+  skills: "Some Python and command line; some knowledge of AGN preferred"
+  description: |
+    The fraction of obscured AGN rises towards high redshift, but what drives this is still unclear.
+    The student will combine measurements from deep X-ray surveys, test with simulated galaxies whether
+    the host galaxy hides the black hole, and compare X-ray absorption with optical/UV reddening.
