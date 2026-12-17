@@ -75,7 +75,7 @@ section.wrap { margin-top: 56px; }
 #nav a[aria-current="page"] { color: #fff6ec; background: var(--rust); font-weight: 600; }
 .nav-toggle { display: none; margin-left: auto; background: var(--surface); color: var(--text);
   border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; font: inherit; cursor: pointer; }
-@media (max-width: 860px) {
+@media (max-width: 920px) {
   .nav-toggle { display: block; }
   #nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: var(--void); border-bottom: 1px solid var(--line); }
   #nav.open { display: block; }
