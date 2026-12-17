@@ -292,7 +292,7 @@ render.publications = async (cfg, main) => {
     <div class="pub-tools">
       <input type="search" id="q" placeholder="Search title, author, journal…" aria-label="Search publications">
       <select id="topic" aria-label="Topic"><option value="">All topics</option>${topics.map((t) => `<option${t === state.topic ? " selected" : ""}>${esc(t)}</option>`).join("")}</select>
-      <select id="type" aria-label="Type"><option value="">All types</option><option value="refereed">Refereed</option><option value="proceedings">Proceedings</option></select>
+      <select id="type" aria-label="Type"><option value="">All types</option><option value="refereed">Refereed</option><option value="proceedings">Proceedings</option><option value="submitted">Submitted</option></select>
     </div>
     <p class="muted" id="count"></p>
   </section>
@@ -310,7 +310,7 @@ render.publications = async (cfg, main) => {
         return `<li class="pub">
           <a class="pub-title" href="${esc(link)}" target="_blank" rel="noopener">${esc(p.title)}</a>
           <div class="authors">${authorsHtml(p.authors)}</div>
-          <div class="meta"><i>${esc(p.journal)}</i> (${esc(p.year)})${p.type === "proceedings" ? ' · <span class="tag">proceedings</span>' : ""}${p.topic ? ` · <span class="tag">${esc(p.topic)}</span>` : ""}</div>
+          <div class="meta"><i>${esc(p.journal)}</i> (${esc(p.year)})${p.type && p.type !== "refereed" ? ` · <span class="tag">${esc(p.type)}</span>` : ""}${p.topic ? ` · <span class="tag">${esc(p.topic)}</span>` : ""}</div>
         </li>`; }).join("")}</ol>`;
     }).join("") || `<p class="muted">No papers match.</p>`;
     $("#publist").querySelectorAll("[data-expand]").forEach((b) => b.addEventListener("click", () => {
