@@ -31,11 +31,11 @@
 
 - name: "Bartolomeo Trefoloni"
   role: founder
-  position: "Postdoctoral researcher"      # <-- CHECK
-  affiliation: "Affiliation to be added"   # <-- REPLACE
+  position: "Postdoctoral Researcher (WINGS team)"
+  affiliation: "Scuola Normale Superiore, Pisa, Italy"
   photo: ""
-  interests: "Panchromatic properties of quasars across cosmic time, quasars as standard candles, JWST-discovered AGN and Little Red Dots."
+  interests: "Accretion disc modelling and Eddington ratios of quasars, JWST/NIRSpec IFU studies of AGN and quasars at the epoch of reionisation, broad-line regions, outflows, Little Red Dots, quasar SEDs."
   links:
-    email: ""
-    orcid: ""
+    email: "bartolomeo.trefoloni@sns.it"
+    orcid: "https://orcid.org/0009-0007-3295-8669"
     website: ""

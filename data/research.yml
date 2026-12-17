@@ -19,6 +19,11 @@
   short: "How the hot corona and the accretion disc talk to each other."
   text: "The tight, non-linear relation between the X-ray and UV luminosity of AGN tells us that the accretion disc and the X-ray corona are coupled. We study its dispersion, its dependence on black hole mass and accretion rate, and what it reveals about the physics of the innermost regions."
 
+- title: "Accretion discs and Eddington ratios"
+  scale: both
+  short: "How fast do quasars really eat?"
+  text: "By modelling the accretion disc emission of large quasar samples, from cosmic noon to the epoch of reionisation, we measure black hole masses and Eddington ratios in a self-consistent way. Our results point to thin discs and a remarkably narrow, sub-Eddington distribution of accretion rates, and we test where and when black holes may cross the Eddington limit."
+
 - title: "Quasars as cosmological probes"
   scale: distant
   short: "Turning quasars into standard candles."
@@ -27,7 +32,7 @@
 - title: "High-z AGN and Little Red Dots"
   scale: distant
   short: "Black holes in the young Universe."
-  text: "JWST has revealed a population of compact, red, broad-line sources in the early Universe. Combining JWST with deep X-ray data, we test which accretion scenarios are compatible with their puzzling properties, alongside the most luminous quasars at z > 3."
+  text: "JWST has revealed a population of compact, red, broad-line sources in the early Universe and lets us study the brightest quasars at the epoch of reionisation in unprecedented detail. With JWST/NIRSpec integral-field spectroscopy (GA-NIFS) and deep X-ray data we measure their accretion rates, the chemistry of their broad-line regions and the power of their outflows, and test which scenarios can explain the puzzling properties of Little Red Dots."
 
 - title: "Obscuration and outflows"
   scale: both
