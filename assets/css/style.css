@@ -2,18 +2,12 @@
    DISCO — colours sampled from Van Gogh, "Willows at Sunset" (1888).
    Change the values below to restyle the whole site.
    ===================================================================== */
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-greek-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
-  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-greek-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
-  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-ext-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-ext-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-opsz-normal.woff2) format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap;
+@font-face { font-family: "Inter"; src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap;
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-@font-face { font-family: "Source Serif 4"; src: url(../fonts/source-serif-4-latin-opsz-italic.woff2) format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap;
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: "Inter"; src: url(../fonts/inter-latin-ext-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap;
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: "Inter"; src: url(../fonts/inter-greek-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap;
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF; }
 
 :root {
   --void:     #fbdfb4;   /* panels: pale orange sky */
@@ -36,11 +30,11 @@
   --river:    #28627c;   /* footer */
   --radius:   14px;
   --maxw:     1140px;
-  --font:     "Source Serif 4", Georgia, serif;   /* the only font of the site */
+  --font:     "Inter", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;   /* the only font of the site */
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; font-size: 106.25%; }
+html { scroll-behavior: smooth; font-size: 100%; }
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font: 1rem/1.6 var(--font);
@@ -51,7 +45,7 @@ body {
 #main { flex: 1; }
 a { color: var(--jet); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--rust); }
-h1, h2, h3 { font-family: var(--font); font-weight: 600; line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.01em; }
+h1, h2, h3 { font-family: var(--font); font-weight: 700; line-height: 1.15; margin: 0 0 .5em; letter-spacing: -.02em; }
 h1 { color: var(--red); font-size: clamp(2.2rem, 5vw, 3.4rem); }
 h2 { font-size: 1.55rem; }
 h3 { font-size: 1.15rem; }
@@ -132,7 +126,7 @@ body[data-page="home"] .site-footer { margin-top: 0; }
   display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; align-items: center; }
 .hero h1 { font-size: clamp(3.5rem, 10vw, 6.5rem); letter-spacing: .14em; margin-bottom: .1em;
   background: linear-gradient(100deg, #fbf2e6 30%, var(--sun) 70%, var(--ember)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.acronym { font-family: var(--font); font-style: italic; font-size: 1.2rem; color: #f3d79a; max-width: 520px; }
+.acronym { font-family: var(--font); font-size: 1.2rem; color: #f3d79a; max-width: 520px; }
 .acronym b { color: var(--sun); font-style: normal; font-weight: 700; font-size: 1.15em; }
 .tagline { font-size: 1.15rem; max-width: 540px; }
 .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
@@ -177,7 +171,7 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 /* ---------- research ---------- */
 .research-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
 .research h2 { margin-top: 12px; font-size: 1.35rem; }
-.research .short { color: var(--gold); font-style: italic; font-family: var(--font); }
+.research .short { color: var(--gold); font-weight: 500; font-family: var(--font); }
 .research.local { border-top: 3px solid var(--gold); }
 .research.distant { border-top: 3px solid var(--jet); }
 .research.both { border-image: linear-gradient(90deg, var(--gold), var(--jet)) 1; border-top-width: 3px; border-style: solid; border-left: 0; border-right: 0; border-bottom: 0; }
