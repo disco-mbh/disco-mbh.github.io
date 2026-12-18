@@ -6,17 +6,6 @@
 #  The three entries below are EXAMPLES: edit or delete them.
 # ============================================================
 
-- title: "Hunting tidal disruption events in X-ray archives"
-  level: "Master"
-  status: open
-  supervisors: "A. Sacchi"
-  where: "INAF – IASF Milano"
-  skills: "Python, basic X-ray astronomy (we will teach you the rest)"
-  description: |
-    Thousands of X-ray sources in the Chandra and XMM-Newton catalogues have never been looked at closely.
-    The student will cross-match these catalogues with optical surveys to find nuclear flares
-    consistent with tidal disruption events, and characterise their spectra and light curves.
-
 - title: "How tight is the X-ray/UV relation of quasars?"
   level: "Bachelor / Master"
   status: open
@@ -24,19 +13,19 @@
   where: "Remote / co-supervised"
   skills: "Python, statistics"
   description: |
-    The relation between X-ray and UV luminosity of quasars is the key to use them as standard candles.
+    The relation between X-ray and UV luminosity of quasars is the key to using them as standard candles.
     The project will test how the observed scatter depends on the sample selection and on the
     quality of the data, using public SDSS and eROSITA catalogues.
 
-- title: "Little Red Dots in the X-rays"
+- title: "Little Blue Dots in SDSS"
   level: "Master / PhD"
   status: open
   supervisors: "A. Sacchi, B. Trefoloni"
-  where: "INAF – IASF Milano"
+  where: "INAF – IASF Milano / SNS Pisa"
   skills: "Python; interest in high-redshift galaxies"
   description: |
-    JWST found many compact red sources at high redshift that show broad lines but are surprisingly
-    faint in the X-rays. The student will stack deep Chandra data to constrain their accretion properties.
+    JWST found many compact AGN at high redshift that show broad lines but whose nature still remains heavily debated. 
+    The student will search for local counterparts of the so-called little blue dots in the Sloan Digital Sky Survey.
 
 - title: "Catching a corona in the act: the flare of NGC 3783"
   level: "Master"
