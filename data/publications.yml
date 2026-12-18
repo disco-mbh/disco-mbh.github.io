@@ -6,15 +6,28 @@
 #        a NASA/ADS search link from the title.
 #  topic: should match one of the titles in data/research.yml (optional)
 #  type: refereed | proceedings | submitted
+#  arxiv: arXiv id (optional)
+#  Listed: papers with at least two of A. Sacchi, M. Signorini, B. Trefoloni
+#  (no catalogues or conference contributions).
 # ============================================================
 
+- title: "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between"
+  authors: "B. Trefoloni, S. Carniani, R. Maiolino, F. D'Eugenio, X. Ji, A. Marconi, C. Marconcini, G. Mazzolari, E. Parlanti, G. Risaliti, A. Sacchi, J. Scholtz, M. Signorini, S. Zamora"
+  journal: "arXiv:2612.17577"
+  year: 2026
+  type: submitted
+  topic: "Accretion discs and Eddington ratios"
+  link: "https://arxiv.org/abs/2612.17577"
+  arxiv: "2612.17577"
+
 - title: "Fooled by mass? Recovering the Γ–λEdd relation of quasars from their X-ray variability"
-  authors: "M. Signorini, ..., A. Sacchi, ..., B. Trefoloni, ..."   # <-- complete the author list (and check the order)
+  authors: "M. Signorini, A. Sacchi, B. Trefoloni, M. Guainazzi, E. Lusso, E. Nardini, C. Niccolai, F. Ricci, A. Shlentsova, M. Rałowski"
   journal: "arXiv:2609.37607"
   year: 2026
   type: submitted
   topic: "Accretion discs and Eddington ratios"
   link: "https://arxiv.org/abs/2609.37607"
+  arxiv: "2609.37607"
 
 - title: "The X-ray-to-UV relation does not evolve in homogeneous quasar samples"
   authors: "G. Risaliti, E. Lusso, E. Nardini, C. Niccolai, M. Ralowski, A. Sacchi, A. Shlentsova, M. Signorini, B. Trefoloni"
@@ -22,7 +35,26 @@
   year: 2026
   type: refereed
   topic: "Quasars as cosmological probes"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202661318"
+  arxiv: "2606.07730"
+
+- title: "The X-ray properties of the most luminous quasars with strong emission-line outflows"
+  authors: "A. Shlentsova, B. Trefoloni, M. Signorini, G. Risaliti, E. Lusso, E. Nardini, F. E. Bauer, M. J. Temple, A. L. Rankine, G. T. Richards"
+  journal: "A&A, 707, A313"
+  year: 2026
+  type: refereed
+  topic: "Obscuration and outflows"
+  link: "https://doi.org/10.1051/0004-6361/202555381"
+  arxiv: "2602.06793"
+
+- title: "The accretion of quasars at the epoch of reionisation: JWST catches the primeval monsters slowly feasting"
+  authors: "B. Trefoloni, E. Nardini, S. Carniani, E. Lusso, A. Marconi, E. Parlanti, A. Sacchi, A. Shlentsova, M. Signorini, G. Risaliti, S. Zamora"
+  journal: "A&A, 716, A113"
+  year: 2026
+  type: refereed
+  topic: "High-z AGN and Little Red Dots"
+  link: "https://doi.org/10.1051/0004-6361/202558661"
+  arxiv: "2512.16981"
 
 - title: "The X-ray–UV luminosity relation of eROSITA quasars"
   authors: "A. Sacchi, G. Risaliti, M. Signorini, E. Nardini, E. Lusso, B. Trefoloni"
@@ -30,15 +62,44 @@
   year: 2025
   type: refereed
   topic: "Disc–corona physics"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202556708"
+  arxiv: "2508.00732"
+
+- title: "The radio properties of the JWST-discovered AGN"
+  authors: "G. Mazzolari, R. Gilli, R. Maiolino, I. Prandoni, I. Delvecchio, C. Norman, E. F. Jimenez-Andrade, S. Belladitta, F. Vito, E. Momjian, M. Chiaberge, B. Trefoloni, M. Signorini, X. Ji, Q. D'Amato, G. Risaliti, R. D. Baldi, A. Fabian, H. Übler, F. D'Eugenio, J. Scholtz, I. Juodžbalis, M. Mignoli, M. Brusa, E. Murphy, T. W. B. Muxlow"
+  journal: "A&A, 706, A372"
+  year: 2026
+  type: refereed
+  topic: "High-z AGN and Little Red Dots"
+  link: "https://doi.org/10.1051/0004-6361/202453317"
+  arxiv: "2412.04224"
+
+- title: "The near-infrared SED of blue quasars: what drives the evolution of the dusty torus?"
+  authors: "B. Trefoloni, R. Gilli, E. Lusso, A. Marconi, G. Mazzolari, E. Nardini, G. Risaliti, M. Signorini"
+  journal: "A&A, 697, A223"
+  year: 2025
+  type: refereed
+  topic: "Obscuration and outflows"
+  link: "https://doi.org/10.1051/0004-6361/202452609"
+  arxiv: "2410.10941"
+
+- title: "JWST meets Chandra: a large population of Compton thick, feedback-free, and intrinsically X-ray weak AGN, with a sprinkle of SNe"
+  authors: "R. Maiolino, G. Risaliti, M. Signorini, B. Trefoloni, I. Juodzbalis, J. Scholtz, H. Uebler, F. D'Eugenio, S. Carniani, A. Fabian, X. Ji, G. Mazzolari, E. Bertola, M. Brusa, A. J. Bunker, S. Charlot, A. Comastri, G. Cresci, C. N. DeCoursey, E. Egami, F. Fiore, R. Gilli, M. Perna, S. Tacchella, G. Venturi"
+  journal: "MNRAS, 538, 1921"
+  year: 2025
+  type: refereed
+  topic: "High-z AGN and Little Red Dots"
+  link: "https://doi.org/10.1093/mnras/staf359"
+  arxiv: "2405.00504"
 
 - title: "Quasars as standard candles VI: spectroscopic validation of the cosmological sample"
-  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, A. Marconi, G. Bargiacchi, A. Sacchi, P. Pietrini, M. Signorini"
+  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, A. Marconi, G. Bargiacchi, A. Sacchi, M. Signorini"
   journal: "A&A, 689, A109"
   year: 2024
   type: refereed
   topic: "Quasars as cosmological probes"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202348938"
+  arxiv: "2404.07205"
 
 - title: "Quasars as standard candles V. Accounting for the dispersion in the LX–LUV relation down to ≲ 0.06 dex"
   authors: "M. Signorini, G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, A. Sacchi, B. Trefoloni"
@@ -46,39 +107,26 @@
   year: 2024
   type: refereed
   topic: "Disc–corona physics"
-  link: ""
-
-- title: "The most luminous blue quasars at 3.0 < z < 3.3. III. LBT spectra and accretion parameters"
-  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, G. Bargiacchi, S. Bisogni, F. Civano, M. Elvis, G. Fabbiano, R. Gilli, A. Marconi, G. T. Richards, A. Sacchi, F. Salvestrini, M. Signorini, C. Vignali"
-  journal: "A&A, 677, A111"
-  year: 2023
-  type: refereed
-  topic: "High-z AGN and Little Red Dots"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202348941"
+  arxiv: "2312.08448"
 
 - title: "Quasars as standard candles IV. Analysis of the X-ray and UV indicators of the disc-corona relation"
-  authors: "M. Signorini, G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, A. Sacchi, B. Trefoloni"
+  authors: "M. Signorini, G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, A. Sacchi, B. Trefoloni"
   journal: "A&A, 676, A143"
   year: 2023
   type: refereed
   topic: "Disc–corona physics"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202346104"
+  arxiv: "2306.16438"
 
-- title: "Building the high-redshift Hubble Diagram with quasars"
-  authors: "M. Signorini, G. Risaliti, A. Sacchi, E. Lusso, E. Nardini"
-  journal: "MmSAI, 94, 259"
+- title: "The most luminous blue quasars at 3.0 < z < 3.3. III. LBT spectra and accretion parameters"
+  authors: "B. Trefoloni, E. Lusso, E. Nardini, G. Risaliti, G. Bargiacchi, S. Bisogni, F. M. Civano, M. Elvis, G. Fabbiano, R. Gilli, A. Marconi, G. T. Richards, A. Sacchi, F. Salvestrini, M. Signorini, C. Vignali"
+  journal: "A&A, 677, A111"
   year: 2023
-  type: proceedings
-  topic: "Quasars as cosmological probes"
-  link: ""
-
-- title: "Quasars as high-redshift standard candles"
-  authors: "G. Risaliti, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, A. Sacchi, M. Signorini, B. Trefoloni"
-  journal: "Astron. Nachr., e20230054"
-  year: 2023
-  type: proceedings
-  topic: "Quasars as cosmological probes"
-  link: ""
+  type: refereed
+  topic: "High-z AGN and Little Red Dots"
+  link: "https://doi.org/10.1051/0004-6361/202346024"
+  arxiv: "2305.07699"
 
 - title: "Quasars as high-redshift standard candles"
   authors: "A. Sacchi, G. Risaliti, M. Signorini, E. Lusso, E. Nardini, G. Bargiacchi, S. Bisogni, F. Civano, M. Elvis, G. Fabbiano, R. Gilli, B. Trefoloni, C. Vignali"
@@ -86,15 +134,8 @@
   year: 2022
   type: refereed
   topic: "Quasars as cosmological probes"
-  link: ""
-
-- title: "Quasars at High-Redshift: Physics and Cosmology"
-  authors: "G. Risaliti, A. Caccianiga, R. Gilli, M. Paolillo, L. Amati, G. Bargiacchi, S. Belladitta, D. Dallacasa, A. Diana, T. Di Girolamo, F. Haardt, L. Ighina, E. Lusso, S. Marchesi, A. Moretti, R. Nanni, E. Nardini, A. Peca, E. Piedipalumbo, A. Sacchi, T. Sbarrato, P. Severgnini, M. Signorini, C. Spingola, B. Trefoloni"
-  journal: "MmSAI, 93, 64"
-  year: 2022
-  type: proceedings
-  topic: "Quasars as cosmological probes"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202243411"
+  arxiv: "2206.13528"
 
 - title: "The most luminous blue quasars at 3.0 < z < 3.3. II. C IV/X-ray emission and accretion disc physics"
   authors: "E. Lusso, E. Nardini, S. Bisogni, G. Risaliti, R. Gilli, G. T. Richards, F. Salvestrini, C. Vignali, G. Bargiacchi, F. Civano, M. Elvis, G. Fabbiano, A. Marconi, A. Sacchi, M. Signorini"
@@ -102,4 +143,5 @@
   year: 2021
   type: refereed
   topic: "Disc–corona physics"
-  link: ""
+  link: "https://doi.org/10.1051/0004-6361/202141356"
+  arxiv: "2107.02806"
