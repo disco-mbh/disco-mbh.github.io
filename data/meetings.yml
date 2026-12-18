@@ -1,5 +1,5 @@
 # ============================================================
-#  GROUP MEETINGS (shown in the calendar on the Meetings page)
+#  GROUP MEETINGS (shown on the Calendar page)
 #  date: YYYY-MM-DD (first occurrence)   time / end: HH:MM (Italian time)
 #  where: room or video-call link (leave "" to hide)
 #  repeat: weekly | biweekly | monthly   (optional)  +  until: YYYY-MM-DD

@@ -5,12 +5,13 @@
 
 const PAGES = [
   { id: "home",         href: "index.html",        label: "Home" },
+  { id: "news",         href: "news.html",         label: "News" },
   { id: "research",     href: "research.html",     label: "Research" },
   { id: "people",       href: "people.html",       label: "People" },
   { id: "publications", href: "publications.html", label: "Publications" },
   { id: "theses",       href: "theses.html",       label: "Theses" },
   { id: "conferences",  href: "conferences.html",  label: "Conferences" },
-  { id: "meetings",     href: "meetings.html",     label: "Meetings" },
+  { id: "meetings",     href: "meetings.html",     label: "Calendar" },
 ];
 
 /* ---------------- helpers ---------------- */
@@ -325,7 +326,7 @@ render.publications = async (cfg, main) => {
 
 render.theses = async (cfg, main) => {
   const theses = await load("theses");
-  const order = { open: 0, assigned: 1, closed: 2 };
+  const order = { open: 0, "in progress": 1, assigned: 2, closed: 3 };
   theses.sort((a, b) => (order[a.status] ?? 3) - (order[b.status] ?? 3));
   main.innerHTML = `
   <section class="wrap page-head">
@@ -339,10 +340,11 @@ render.theses = async (cfg, main) => {
   </section>
   <section class="wrap grid theses">
     ${theses.map((t) => `<article class="card thesis" data-status="${esc(t.status)}">
-      <div class="badges"><span class="pill">${esc(t.level)}</span><span class="pill status ${esc(t.status)}">${esc(t.status)}</span></div>
+      <div class="badges"><span class="pill">${esc(t.level)}</span><span class="pill status ${slug(t.status)}">${esc(t.status)}</span></div>
       <h2>${esc(t.title)}</h2>
       <dl>
         ${t.supervisors ? `<dt>Supervisors</dt><dd>${esc(t.supervisors)}</dd>` : ""}
+        ${t.student ? `<dt>Student</dt><dd>${esc(t.student)}</dd>` : ""}
         ${t.where ? `<dt>Where</dt><dd>${esc(t.where)}</dd>` : ""}
         ${t.skills ? `<dt>Skills</dt><dd>${esc(t.skills)}</dd>` : ""}
       </dl>
@@ -388,6 +390,16 @@ render.conferences = async (cfg, main) => {
   </ul></section>` : ""}`;
 };
 
+render.news = async (cfg, main) => {
+  const news = await load("news");
+  news.sort((a, b) => ds(b.date).localeCompare(ds(a.date)));
+  main.innerHTML = `<section class="wrap page-head"><h1>News</h1>
+    <p class="lead">What the group has been up to.</p></section>
+  <section class="wrap"><ul class="news-list">
+    ${news.map((n) => `<li class="card news-item"><time>${fmtDate(ds(n.date))}</time><div class="prose">${md(n.text)}</div></li>`).join("")}
+  </ul></section>`;
+};
+
 render.meetings = async (cfg, main) => {
   const meetings = await load("meetings");
   const events = expandMeetings(meetings);
@@ -396,7 +408,7 @@ render.meetings = async (cfg, main) => {
   let view = parts(upcoming[0]?.date || today); // start on the month of the next meeting
   main.innerHTML = `
   <section class="wrap page-head">
-    <h1>Meetings</h1>
+    <h1>Calendar</h1>
     <p class="lead">When and where the group meets. Use <b>+ Calendar</b> to add a meeting to your own calendar,
     or download them all at once.</p>
     <button class="btn" id="all-ics">Download all meetings (.ics)</button>

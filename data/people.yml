@@ -39,3 +39,25 @@
     email: "bartolomeo.trefoloni@sns.it"
     orcid: "https://orcid.org/0009-0007-3295-8669"
     website: ""
+
+- name: "Carlotta Cherubini"
+  role: student
+  position: "Master student"
+  affiliation: "Leiden University, The Netherlands"
+  photo: ""
+  interests: "Master thesis on X-ray weak AGN with M. Signorini. Carlotta will start her PhD in Geneva, Switzerland, in February 2027."
+  links:
+    email: ""
+    orcid: ""
+    website: ""
+
+- name: "B. Miklošová"
+  role: student
+  position: "Master student"
+  affiliation: "University of Brno, Czech Republic"
+  photo: ""
+  interests: "LEAPS student at ESA – ESTEC in summer 2026, working on the analysis of X-ray weak AGN."
+  links:
+    email: ""
+    orcid: ""
+    website: ""

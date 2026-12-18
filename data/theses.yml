@@ -1,7 +1,8 @@
 # ============================================================
 #  THESIS PROPOSALS
 #  level: Bachelor | Master | PhD   (you can write more than one: "Bachelor / Master")
-#  status: open | assigned | closed
+#  status: open | in progress | assigned | closed
+#  student: name of the student, once the project has one (optional)
 #  description: Markdown allowed. Use "|" and indent to write several lines.
 #  The three entries below are EXAMPLES: edit or delete them.
 # ============================================================
@@ -48,3 +49,15 @@
     The fraction of obscured AGN rises towards high redshift, but what drives this is still unclear.
     The student will combine measurements from deep X-ray surveys, test with simulated galaxies whether
     the host galaxy hides the black hole, and compare X-ray absorption with optical/UV reddening.
+
+- title: "Dark cores of bright AGN: the X-ray weak mystery"
+  level: "Master"
+  status: "in progress"
+  supervisors: "M. Signorini"
+  student: "C. Cherubini"
+  where: "Leiden University"
+  skills: "Basic Python; background in astrophysics, ideally some knowledge of AGN"
+  description: |
+    Some AGN look normal in the UV but are much fainter than expected in X-rays. Combining archival
+    XMM-Newton data with new UV observations from the Large Binocular Telescope, the student will look
+    for signs of outflows or obscuration and compare these X-ray weak AGN with normal ones.

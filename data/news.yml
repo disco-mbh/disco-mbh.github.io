@@ -3,6 +3,17 @@
 #  Add new items at the TOP. text: Markdown allowed.
 # ============================================================
 
+- date: 2026-12-18
+  text: >-
+    Our XMM-Newton proposal **"Is X-ray weakness a transient state in quasars?"** (PI M. Signorini,
+    co-Is A. Sacchi and B. Trefoloni) has been accepted in the latest XMM-Newton call (AO-26).
+    [See the results](https://www.cosmos.esa.int/web/xmm-newton/otac-results-online?p_p_id=com_liferay_iframe_web_portlet_IFramePortlet_INSTANCE_P1hSMPaLMd0W&_com_liferay_iframe_web_portlet_IFramePortlet_INSTANCE_P1hSMPaLMd0W_iframe_ao=26&_com_liferay_iframe_web_portlet_IFramePortlet_INSTANCE_P1hSMPaLMd0W_iframe_p=id).
+
+- date: 2026-12-08
+  text: >-
+    Bartolomeo's paper [*The accretion of quasars at the epoch of reionisation: JWST catches the primeval
+    monsters slowly feasting*](https://scixplorer.org/abs/2026A%26A...716A.113T/abstract) is out in A&A.
+
 - date: 2026-12-17
   text: "**DISCO is online!** Welcome to the new home of our group."
 
