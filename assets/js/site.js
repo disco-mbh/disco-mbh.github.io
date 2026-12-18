@@ -91,9 +91,7 @@ function renderChrome(cfg, page) {
     btn.setAttribute("aria-expanded", String(!open));
     $("#nav").classList.toggle("open", !open);
   });
-  // The bottom banner appears only when there is something to link to (see data/config.yml)
-  const hasLinks = cfg.email || cfg.github || cfg.ads_library;
-  $("#footer").innerHTML = !hasLinks ? "" : `
+  $("#footer").innerHTML = `
   <footer class="site-footer">
     <div><strong>${esc(cfg.name)}</strong> — ${esc(cfg.full_name)}</div>
     <div class="foot-links">
@@ -333,7 +331,7 @@ render.theses = async (cfg, main) => {
   <section class="wrap page-head">
     <h1>Thesis proposals</h1>
     <p class="lead">Looking for a Bachelor, Master or PhD project on black holes? These are the projects we are currently offering.
-    Don't see the right one? ${cfg.email ? `<a href="mailto:${esc(cfg.email)}?subject=${encodeURIComponent("Thesis enquiry")}">Write to us</a>` : "Write to us"} — we are happy to shape a project around your interests.</p>
+    Don't see the right one? Write to us${cfg.email ? ` at <a href="mailto:${esc(cfg.email)}?subject=${encodeURIComponent("Thesis enquiry")}">${esc(cfg.email)}</a>` : ""} — we are happy to shape a project around your interests.</p>
     <div class="filters" role="group" aria-label="Filter by status">
       <button class="chip active" data-f="open">Open</button>
       <button class="chip" data-f="all">All</button>
