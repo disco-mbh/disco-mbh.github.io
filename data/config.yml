@@ -11,7 +11,7 @@ tagline: "From the nearest nuclear transients to the most distant quasars: we st
 email: ""   # <-- REPLACE
 
 # Optional links (leave "" to hide)
-github: "https://github.com/disco-mbh"
+github: ""             # e.g. "https://github.com/disco-mbh" once there is public code to share
 ads_library: ""        # link to a public NASA/ADS library with all group papers
 
 # Optional: a Google Calendar to embed in the Meetings page.

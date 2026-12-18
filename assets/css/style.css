@@ -267,3 +267,4 @@ body[data-page="home"] .site-footer { margin-top: 0; }
 .speakers { color: var(--muted); }
 .conf h3 { margin-top: 1.2em; }
 .conf .btn { margin-top: 18px; }
+body:not([data-page="home"]) #footer:empty { height: 64px; }
