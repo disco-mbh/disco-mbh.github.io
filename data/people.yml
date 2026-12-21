@@ -40,6 +40,17 @@
     orcid: "https://orcid.org/0009-0007-3295-8669"
     website: ""
 
+- name: "Susanna Bisogni"
+  role: member
+  position: "Researcher"
+  affiliation: "INAF – IASF Milano, Italy"
+  photo: ""
+  interests: ""
+  links:
+    email: ""
+    orcid: ""
+    website: ""
+
 - name: "Carlotta Cherubini"
   role: student
   position: "Master student"
